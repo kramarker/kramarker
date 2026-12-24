@@ -23,7 +23,7 @@ stressed-volatility, and SPY block-bootstrap return models (5,000 paths per scen
 
 ## Tools
 
-Python (pandas, NumPy, matplotlib, pytest) · C++20 (CMake, GoogleTest, Google Benchmark) · C · SystemVerilog · MATLAB · Git · Linux
+Python (pandas, NumPy, matplotlib, pytest) · C++20 (CMake, GoogleTest, Google Benchmark) · C · SystemVerilog · MATLAB (basic) · Git · Linux
 
 ## Contact
 
